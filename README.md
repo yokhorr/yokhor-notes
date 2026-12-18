@@ -9,6 +9,9 @@
 - [1-й коллоквиум](pdfs/dm-s3-cq1.pdf)
 - [2-й коллоквиум](pdfs/dm-s3-cq2.pdf)
 
+**Теория вероятностей:**
+- [Все билеты](pdfs/pt.pdf)
+
 ## Другие полезные конспекты:
 - [Вячеслава Чепелина (y2024, 38-39)](https://vyacheslavchepelin.github.io/ct-notes/)
 - [Ивана Кочелорова (y2023, 36-37)](https://github.com/imkochelorov/ITMO)
