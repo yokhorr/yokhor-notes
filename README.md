@@ -12,6 +12,9 @@
 **Теория вероятностей:**
 - [Все билеты](pdfs/pt.pdf)
 
+**Математическая логика:**
+- [Все билеты](pdfs/logic.pdf)
+
 ## Другие полезные конспекты:
 - [Вячеслава Чепелина (y2024, 38-39)](https://vyacheslavchepelin.github.io/ct-notes/)
 - [Ивана Кочелорова (y2023, 36-37)](https://github.com/imkochelorov/ITMO)
